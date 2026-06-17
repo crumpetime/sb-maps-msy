@@ -1,0 +1,14 @@
+{
+    "name": "New Orleans",
+    "code": "MSY",
+    "description": "Revitalise the Creole City with radical new transit lines.",
+    "population": 940000,
+    "initialViewState": {
+	"zoom": 12,
+	"latitude": 29.991962,
+	"longitude": -90.087547,
+	"bearing": 0
+		},
+    "creator": "muffintime",
+    "version": "1.0.0"
+}
